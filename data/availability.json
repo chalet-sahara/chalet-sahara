@@ -1,8 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:33:47.628Z",
+  "generated_at": "2027-01-02T03:07:10.783Z",
   "source": "Généré automatiquement à partir du calendrier Airbnb. Ne pas éditer manuellement.",
   "blocked": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -70,6 +69,7 @@
     "2027-03-06",
     "2027-03-07",
     "2027-03-08",
-    "2028-12-31"
+    "2028-12-31",
+    "2029-01-01"
   ]
 }
